@@ -1,0 +1,520 @@
+{% extends "portfolio/base.html" %}
+{% load static %}
+
+{% block content %}
+
+<!-- Home Section -->
+<section id="home" class="hero">
+    <div class="hero-container">
+        <div class="hero-image">
+            <div class="glow-effect"></div>
+            <div class="image-wrapper">
+                <img src="{% static 'images/profile.jpg' %}" alt="Sidrick Syend Diana Profile Photo">
+            </div>
+            <div class="badge">Available for Hire</div>
+        </div>
+        <div class="hero-content">
+            <p class="greeting">Hello, I'm Sidrick Syend Q. Diana</p>
+            <h1 class="title">
+                <span class="title-white">Web & Android</span>
+                <span class="title-gradient2">Developer</span>
+            </h1>
+            <p class="description">
+                Crafting beautiful, performant, and user-centric digital experiences. 
+                I transform ideas into reality through clean code and intuitive design.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="#contact" class="btn-secondary">Get In Touch</a>
+            </div>
+            
+            <!-- Social Media Links -->
+            <div class="social-links">
+                <a href="https://facebook.com/yourprofile" target="_blank" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://t.me/yourusername" target="_blank" title="Telegram">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="mailto:your.email@example.com" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://github.com/yourusername" target="_blank" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Typing Animation -->
+    <div class="typing-container">
+        <h2><span id="typing"></span></h2>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="container my-5">
+    <div class="text-center mb-5">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Passionate developer creating innovative digital solutions</p>
+    </div>
+    
+    <div class="row align-items-center justify-content-center">
+        <div class="col-lg-4 text-center mb-4 mb-lg-0">
+            <div class="about-image-container">
+                <img src="{% static 'images/profile.jpg' %}" class="about-profile" alt="Sidrick Syend Diana">
+                <div class="about-badge">
+                    <i class="fas fa-code"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-8">
+            <div class="about-card">
+                <div class="about-header">
+                    <h3 class="about-title">Hello, I'm Sidrick Syend Q. Diana</h3>
+                    <p class="about-subtitle">Full-Stack Developer & System Architect</p>
+                </div>
+                
+                <div class="about-content">
+                    <p class="about-description">
+                        I am a dedicated software developer with a strong passion for creating innovative systems that solve real-world problems. With expertise in multiple programming languages and frameworks, I specialize in building robust applications that improve efficiency and user experience.
+                    </p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-rocket highlight-icon"></i>
+                            <div class="highlight-content">
+                                <h4>Innovation</h4>
+                                <p>Transforming ideas into powerful, scalable solutions</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-item">
+                            <i class="fas fa-shield-alt highlight-icon"></i>
+                            <div class="highlight-content">
+                                <h4>Quality</h4>
+                                <p>Writing clean, maintainable code with best practices</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-item">
+                            <i class="fas fa-users highlight-icon"></i>
+                            <div class="highlight-content">
+                                <h4>Impact</h4>
+                                <p>Creating systems that make a real difference</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cta">
+                        <h4>Let's Build Something Amazing Together</h4>
+                        <div class="cta-buttons">
+                            <a href="#projects" class="btn-primary">View My Work</a>
+                            <a href="#contact" class="btn-secondary">Get In Touch</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="container my-5">
+    <div class="text-center mb-5">
+        <h2 class="mb-5">Technical Skills</h2>
+        <p class="lead" style="color: #b3d9ff; max-width: 800px; margin: 0 auto;">
+            Comprehensive skill set covering various programming languages, frameworks, and technologies.
+        </p>
+    </div>
+    
+    <div class="row g-4">
+        <!-- Programming Languages -->
+        <div class="col-lg-6">
+            <div class="skill-card">
+                <h4 class="text-white mb-4"><i class="fas fa-code me-2"></i>Programming Languages</h4>
+                <div class="skill-item">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span>C++</span>
+                        <span class="skill-level">Advanced</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-info" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item mt-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span>Java</span>
+                        <span class="skill-level">Advanced</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-info" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item mt-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span>Python</span>
+                        <span class="skill-level">Advanced</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-info" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item mt-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span>JavaScript</span>
+                        <span class="skill-level">Intermediate</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-info" role="progressbar" style="width: 65%" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Web Technologies -->
+        <div class="col-lg-6">
+            <div class="skill-card">
+                <h4 class="text-white mb-4"><i class="fas fa-globe me-2"></i>Web Technologies</h4>
+                <div class="skill-item">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span>Django</span>
+                        <span class="skill-level">Advanced</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item mt-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span>HTML/CSS</span>
+                        <span class="skill-level">Advanced</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item mt-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span>Bootstrap</span>
+                        <span class="skill-level">Advanced</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item mt-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span>LAMP Stack</span>
+                        <span class="skill-level">Advanced</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Additional Skills -->
+    <div class="row mt-5">
+        <div class="col-12">
+            <div class="skill-card">
+                <h4 class="text-white mb-4"><i class="fas fa-tools me-2"></i>Additional Skills</h4>
+                <div class="row">
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="text-center skill-tag">
+                            <i class="fas fa-database fa-2x mb-2" style="color: #00eaff;"></i>
+                            <p class="mb-0">Database Design</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="text-center skill-tag">
+                            <i class="fas fa-mobile-alt fa-2x mb-2" style="color: #00eaff;"></i>
+                            <p class="mb-0">Mobile Development</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="text-center skill-tag">
+                            <i class="fas fa-shield-alt fa-2x mb-2" style="color: #00eaff;"></i>
+                            <p class="mb-0">Security Systems</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="text-center skill-tag">
+                            <i class="fas fa-cloud fa-2x mb-2" style="color: #00eaff;"></i>
+                            <p class="mb-0">Cloud Computing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="container my-5">
+    <div class="text-center mb-5">
+        <h2 class="mb-5">Education</h2>
+        <p class="lead" style="color: #b3d9ff; max-width: 800px; margin: 0 auto;">
+            My academic journey has provided me with a strong foundation in information technology and software development.
+        </p>
+    </div>
+    
+    <div class="row g-4">
+        <!-- College Education -->
+        <div class="col-lg-6">
+            <div class="education-card">
+                <div class="education-header">
+                    <div class="education-icon">
+                        <i class="fas fa-university fa-3x"></i>
+                    </div>
+                    <div class="education-info">
+                        <h4 class="text-white">Negros Oriental State University (NORSU)</h4>
+                        <h5 class="text-info">Bachelor of Science in Information technology</h5>
+                        <p class="text-white mb-0"><i class="fas fa-calendar me-2"></i>2022 - Present</p>
+                    </div>
+                </div>
+                <div class="education-content mt-3">
+                    <p style="color: #b3d9ff;">
+                        Currently pursuing my BSINT degree at NORSU, focusing on advanced programming concepts, 
+                        software engineering principles, and system development. The program has provided me 
+                        with comprehensive knowledge in:
+                    </p>
+                    <ul class="education-list">
+                        <li>Advanced Algorithms and Data Structures</li>
+                        <li>Software Engineering and Design Patterns</li>
+                        <li>Database Management Systems</li>
+                        <li>Web and Mobile Application Development</li>
+                        <li>Network Security and Cryptography</li>
+                        <li>Artificial Intelligence and Machine Learning</li>
+                    </ul>
+                    <div class="education-achievements">
+                        <h6 class="text-info"><i class="fas fa-trophy me-2"></i>Key Achievements:</h6>
+                        <ul>
+                            <li>Dean's Lister</li>
+                            <li>Outstanding Project Nominee</li>
+                            <li>Active Member of IT Philippine</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+<!-- High School Education -->
+<div class="col-lg-6">
+    <div class="education-card">
+        <div class="education-header">
+            <div class="education-icon">
+                <i class="fas fa-school fa-3x"></i>
+            </div>
+            <div class="education-info">
+                <h4 class="text-white">Don Emilio Macias Memorial High School</h4>
+                <h5 class="text-info">HUMSS Strand (Humanities and Social Sciences)</h5>
+                <p class="text-white mb-0">
+                    <i class="fas fa-calendar me-2"></i>2016 - 2022
+                </p>
+            </div>
+        </div>
+
+        <div class="education-content mt-3">
+            <p style="color: #b3d9ff;">
+                Completed my secondary education under the HUMSS strand, where I developed strong 
+                communication, analytical, and research skills. These competencies strengthened my 
+                ability to understand user needs, collaborate effectively, and approach technology 
+                problems from a human-centered perspective — valuable skills in modern IT and software development environments.
+            </p>
+
+            <ul class="education-list">
+                <li>Critical thinking and analytical problem-solving</li>
+                <li>Research and technical documentation skills</li>
+                <li>Effective written and verbal communication</li>
+                <li>User-centered analysis and project collaboration</li>
+                <li>Presentation and reporting skills useful for IT project workflows</li>
+            </ul>
+
+            <div class="education-achievements">
+                <h6 class="text-info">
+                    <i class="fas fa-trophy me-2"></i>Key Achievements:
+                </h6>
+                <ul>
+                    <li>With Honors</li>
+                    <li>Research and Presentation Projects</li>
+                    <li>Technology and Programming Enthusiast</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+    
+    <!-- Additional Education -->
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="education-card">
+                <h4 class="text-white mb-4"><i class="fas fa-certificate me-2"></i>Certifications & Online Learning</h4>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="certification-item">
+                            <i class="fab fa-python fa-2x mb-2" style="color: #00eaff;"></i>
+                            <h6>Python Programming</h6>
+                            <p class="small text-muted">Coursera - 2022</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="certification-item">
+                            <i class="fas fa-database fa-2x mb-2" style="color: #00eaff;"></i>
+                            <h6>Database Design</h6>
+                            <p class="small text-muted">Udemy - 2021</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="certification-item">
+                            <i class="fab fa-js fa-2x mb-2" style="color: #00eaff;"></i>
+                            <h6>Web Development</h6>
+                            <p class="small text-muted">freeCodeCamp - 2021</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Projects Section -->
+<section id="projects" class="container my-5">
+    <div class="text-center">
+        <h2 class="mb-5">My Systems</h2>
+        <p class="lead mb-5" style="color: #b3d9ff; max-width: 800px; margin: 0 auto;">
+            Here are some of the innovative systems I've developed to solve real-world problems and improve efficiency in various industries.
+        </p>
+    </div>
+    
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="project-card">
+                <div class="project-image-container mb-3">
+                    <img src="{% static 'images/restaurant-system.jpg' %}" class="project-image" alt="Restaurant Ordering System">
+                    <div class="project-overlay">
+                        <i class="fas fa-utensils fa-2x"></i>
+                    </div>
+                </div>
+                <h4>Restaurant Ordering System</h4>
+                <p>
+                    Customers order through a screen instead of waiting in line.
+                    Orders go directly to the teller to reduce long queues.
+                    Features real-time order tracking and kitchen management.
+                </p>
+                <span><i class="fas fa-code"></i> C++ Console Application</span>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="project-card">
+                <div class="project-image-container mb-3">
+                    <img src="{% static 'images/identity-system.jpg' %}" class="project-image" alt="Identity Verification System">
+                    <div class="project-overlay">
+                        <i class="fas fa-shield-alt fa-2x"></i>
+                    </div>
+                </div>
+                <h4>Identity Verification System</h4>
+                <p>
+                    Users register using their national ID.
+                    Police can mark the ID if a person is wanted.
+                    Stores scan IDs and send alerts to police with location data.
+                </p>
+                <span><i class="fas fa-server"></i> LAMP Stack</span>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="project-card">
+                <div class="project-image-container mb-3">
+                    <img src="{% static 'images/barangay-system.png' %}" class="project-image" alt="Barangay Management System">
+                    <div class="project-overlay">
+                        <i class="fas fa-building fa-2x"></i>
+                    </div>
+                </div>
+                <h4>Barangay Management System</h4>
+                <p>
+                    Allows residents to request documents online,
+                    view events, send messages and receive notifications.
+                    Includes mobile app for convenient access.
+                </p>
+                <span><i class="fab fa-java"></i> Java NetBeans + LAMP</span>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="project-card">
+                <div class="project-image-container mb-3">
+                    <img src="{% static 'images/enro-system.png' %}" class="project-image" alt="ENRO Desludging Request System">
+                    <div class="project-overlay">
+                        <i class="fas fa-truck fa-2x"></i>
+                    </div>
+                </div>
+                <h4>ENRO Desludging Request System</h4>
+                <p>
+                    Online scheduling for septic tank desludging with
+                    receipt image upload. Features automated notifications
+                    and service tracking.
+                </p>
+                <span><i class="fas fa-server"></i> LAMP Stack</span>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="project-card">
+                <div class="project-image-container mb-3">
+                    <img src="{% static 'images/hotel-system.png' %}" class="project-image" alt="Mini Hotel System">
+                    <div class="project-overlay">
+                        <i class="fas fa-bed fa-2x"></i>
+                    </div>
+                </div>
+                <h4>Mini Hotel System</h4>
+                <p>
+                    Online booking and hotel management system
+                    built using Django. Features room management,
+                    guest services, and billing.
+                </p>
+                <span><i class="fas fa-python"></i> Django</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <div class="text-center">
+            <h2 class="mb-5">Get In Touch</h2>
+            <div class="contact-info">
+                <p class="mb-3">
+                    <i class="fas fa-envelope me-2"></i>
+                    <a href="mailto:sidrick.sd@gmail.com">sidrick.sd@gmail.com</a>
+                </p>
+                <p class="mb-3">
+                    <i class="fab fa-facebook me-2"></i>
+                    <a href="https://www.facebook.com/sidricksyend.diana.30" target="_blank">facebook.com/Sidrick Syend Diana</a>
+                </p>
+                <p class="mb-3">
+                    <i class="fab fa-telegram me-2"></i>
+                    <a href="https://t.me/yourusername" target="_blank">t.me/yourusername</a>
+                </p>
+                <p class="mb-0">
+                    <i class="fab fa-github me-2"></i>
+                    <a href="https://github.com/sidrick-sd" target="_blank">github.com/sidrick-sd</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
